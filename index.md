@@ -3,16 +3,16 @@ title: Investigating Home-Country Advantage in Professional Tennis
 layout: minimal
 ---
 
-#Investigating Home-Country Advantage in Professional Tennis
+<h1>Investigating Home-Country Advantage in Professional Tennis</h1>
 
-##Introduction
+<h2>Introduction</h2>
 
-##Data
+<h2>Data</h2>
 
-##Analysis
+<h2>Analysis</h2>
 
-##Method
+<h2>Method</h2>
 
-##Results and Findings
+<h2>Results and Findings</h2>
 
-##Future Scope
+<h2>Future Scope</h2>
