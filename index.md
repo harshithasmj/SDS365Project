@@ -4,22 +4,25 @@ layout: minimal
 ---
 <img src="assets/images/banner.jpg" style="width:100%; height:340px; object-fit:cover; border-radius:8px; margin-bottom:1.5rem;" alt="Banner image">
   
-<h1>Investigating Home-Country Advantage in Professional Tennis</h1>
+<h1>Does Playing at Home Help in Tennis?</h1>
 ### An Analysis of ATP and WTA Match Outcomes from 2022–2026
 
 #### Andrew Wei · Harshitha Sriramoju · Saif Farooq · Sparsh Kumar
 
 <h2>Introduction</h2>
-Everyone knows teams like to play at home, but does the same hold in tennis, where one player stands alone on the court? Tennis crowds stay quiet during points, so the cheering boost may be smaller. Players also travel to tournaments around the world, so jet lag and unfamiliar courts could hurt visitors even more. Past studies have looked at this only in small settings, such as one region or one tournament. This project looks at professional matches worldwide to measure how much playing in your home country helps, and whether the effect is real or just chance.
+In football or baseball, a roaring home crowd and a familiar stadium are well-known advantages. Tennis is different. It's one player against another, and the crowd has to stay quiet during points. So does playing in your home country still help? We looked at about 25,000 professional ATP and WTA matches from 2022 to late 2026, across 131 tournaments in 48 countries, to find out.
 
+#### KEY QUESTION
 <h3 style="color: navy;">Accounting for player ranking, tournament level, and surface, do tennis players have an advantage when playing in their home country versus playing abroad? </h3>
 
-<h2>Data</h2>
+<h2>Home players win less than half the time</h2>
+Home players won just 46% of men's matches and 44.8% of women's matches against foreign opponents. The reason is who they're up against as home players are usually ranked lower than their opponents, partly because tournaments invite local players in with wildcards (special entries for players who haven't qualified on ranking). Ranking is by far the best predictor of who wins, so we accounted for that next.
 
-<h2>Analysis</h2>
+<h2>Ranking matters most, but home does help a little</h2>
+Across all matches, the advantage is only about 1 to 2 percentage points, which could be chance. But in close matchups, it grows. When two players were ranked within 25 spots of each other, home players won about 55% of the time, where rankings alone predicted about 50%. The result was the same when both players were in the world's top 50.
 
-<h2>Method</h2>
+<h2>Home advantage looked bigger in competitive matches</h2>
+When players were ranked within 25 spots of each other, home players won about 55% of the time, where rankings alone predicted about 50%. In close matches, home players seemed to do a little better in earlier rounds, when crows are heavily local.
 
-<h2>Results and Findings</h2>
-
-<h2>Future Scope</h2>
+<h2>In summary</h2>
+Playing at home gives tennis players a small nudge, most noticeable in close, high-level matches, but rankings still decide most results.
