@@ -49,14 +49,11 @@ Home players won just 46% of men's matches and 44.8% of women's matches against 
 Across all matches, the boost is only about 1 to 2 percentage points, which could be chance. In close matchups, it grows. When two players were ranked within 25 spots of each other, home players won about 55% of the time, where rankings alone predicted about 50%. The result was similar when both players were in the world's top 50.
 
 <figure class="chart">
-  <h3>Home players beat what rankings predict in close matches</h3>
   <img src="assets/images/00001a.png" alt="Bar chart comparing home players' actual win rates with rankings-based predictions. Home players beat predictions in close matchups.">
   <figcaption>
     <strong>How to read this:</strong> navy bars show how often home players actually won. Grey bars show how often rankings alone say they should have won. A navy bar above its grey bar means the home player beat expectations. Black lines show the margin of error. Only matches with exactly one home player are included.
   </figcaption>
 </figure>
-
-## A word of caution
 
 We chose these groups of matches after looking at the data, and they overlap, so treat this as a strong hint, not a final answer. We also couldn't measure things like travel fatigue or crowd noise.
 
