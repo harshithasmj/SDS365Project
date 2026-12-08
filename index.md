@@ -2,7 +2,28 @@
 title: Investigating Home-Country Advantage in Professional Tennis
 layout: minimal
 ---
-<img src="assets/images/banner.jpg" style="width:100%; height:340px; object-fit:cover; border-radius:8px; margin-bottom:1.5rem;" alt="Banner image">
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Home-Country Advantage in Tennis</title>
+
+  <style>
+    figure.chart { margin: 2rem 0; }
+    figure.chart img { width: 100%; height: auto; display: block; }
+    figure.chart figcaption {
+      font-size: 0.9rem;
+      color: #444;
+      line-height: 1.5;
+      margin-top: 0.5rem;
+      padding-left: 0.75rem;
+      border-left: 3px solid navy;
+    }
+  </style>
+</head>
+
+<body>
+  <img src="assets/images/banner.jpg" style="width:100%; height:340px; object-fit:cover; border-radius:8px; margin-bottom:1.5rem;" alt="Banner image">
   
 <h1>Does Playing at Home Help in Tennis?</h1>
 ### An Analysis of ATP and WTA Match Outcomes from 2022–2026
@@ -27,7 +48,12 @@ When players were ranked within 25 spots of each other, home players won about 5
 <img src="assets/images/00001a.png" style="width:100%; height:100%; object-fit:cover; border-radius:8px; margin-bottom:1.5rem;">
 <h5 style="color: gray;">Navy bars show how often home players actually won. Grey bars show how often rankings alone say they should have won. A navy bar above its grey bar means the home player beat expectations. Black lines show the margin of error. Only matches with one home player are included.</h5>
 
-We chose these groups of matches after looking at the data, and they overlap, so treat this as a strong hint, not a final answer. We also couldn't measure things like travel fatigue or crowd noise.
+  <figure class="chart">
+    <h3>Home players beat what rankings predict in close matches</h3>
+    <img src="assets/images/00001a.png" alt="Bar chart comparing home players' actual win rates with rankings-based predictions. Home players beat predictions in close matchups.">
+    <figcaption>Navy bars show how often home players actually won. Grey bars show how often rankings alone say they should have won. A navy bar above its grey bar means the home player beat expectations. Black lines show the margin of error. Only matches with one home player are included.</figcaption>
+  </figure>
 
-<h2>In summary</h2>
-Playing at home gives tennis players a small nudge, most noticeable in close, high-level matches, but rankings still decide most results.
+  We chose these groups of matches after looking at the data, and they overlap, so treat this as a strong hint, not a final answer. We also couldn't measure things like travel fatigue or crowd noise.
+</body>
+</html>
