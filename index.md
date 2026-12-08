@@ -60,3 +60,5 @@ We chose these groups of matches after looking at the data, and they overlap, so
 ## In Summary
 
 Playing at home gives tennis players a small nudge, most noticeable in close, high-level matches, but rankings still decide most results.
+
+Home crowd is more likely to help in a toss-up than to rescue an underdog. Tennis crowds have to stay quiet during points, so it makes sense that the advantage is smaller than in team sports. Our results are a strong hint, but not a significant conclusion. Future work could use better measures of player skill, such as Elo ratings or recent form, and cover more seasons to see whether the pattern holds over time. Factors like injuries, travel fatigue and crowd support would also give a fuller picture.
