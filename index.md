@@ -42,11 +42,11 @@ Accounting for player ranking, tournament level, and surface, do tennis players 
 
 ## Takeaway 1: Home players win less than half the time
 
-Home players won just 46% of men's matches and 44.8% of women's matches against foreign opponents. That doesn't mean playing at home hurts. Home players are usually ranked lower than their opponents, partly because tournaments invite local players in with wildcards (special entries for players who haven't qualified on ranking). Ranking is by far the best predictor of who wins, so a fair test has to account for it.
+Home players won just 46% of men's matches and 44.8% of women's matches against foreign opponents. The reason is who they're up against as home players are usually ranked lower than their opponents, partly because tournaments invite local players in with wildcards (special entries for players who haven't qualified on ranking). Ranking is by far the best predictor of who wins, so we accounted for that.
 
 ## Takeaway 2: Once rankings are accounted for, home advantage is small but real in close matches
 
-Across all matches, the boost is only about 1 to 2 percentage points, which could be chance. In close matchups, it grows. When two players were ranked within 25 spots of each other, home players won about 55% of the time, where rankings alone predicted about 50%. The result was similar when both players were in the world's top 50.
+Across all matches, the advantage is only about 1 to 2 percentage points, which could be chance. But in close matchups, it grows. When two players were ranked within 25 spots of each other, home players won about 55% of the time, where rankings alone predicted about 50%. The result was the same when both players were in the world's top 50.
 
 <figure class="chart">
   <img src="assets/images/00001a.png" alt="Bar chart comparing home players' actual win rates with rankings-based predictions. Home players beat predictions in close matchups.">
@@ -57,6 +57,6 @@ Across all matches, the boost is only about 1 to 2 percentage points, which coul
 
 We chose these groups of matches after looking at the data, and they overlap, so treat this as a strong hint, not a final answer. We also couldn't measure things like travel fatigue or crowd noise.
 
-## The bottom line
+## In Summary
 
 Playing at home gives tennis players a small nudge, most noticeable in close, high-level matches, but rankings still decide most results.
