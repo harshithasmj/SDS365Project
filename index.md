@@ -25,7 +25,7 @@ Across all matches, the advantage is only about 1 to 2 percentage points, which 
 When players were ranked within 25 spots of each other, home players won about 55% of the time, where rankings alone predicted about 50%. In close matches, home players seemed to do a little better in earlier rounds, when crows are heavily local.
 
 <img src="assets/images/00001a.png" style="width:100%; height:100%; object-fit:cover; border-radius:8px; margin-bottom:1.5rem;">
-<body style="color: gray;">Navy bars show how often home players actually won. Grey bars show how often rankings alone say they should have won. A navy bar above its grey bar means the home player beat expectations. Black lines show the margin of error. Only matches with one home player are included.</body>
+<h5 style="color: gray;">Navy bars show how often home players actually won. Grey bars show how often rankings alone say they should have won. A navy bar above its grey bar means the home player beat expectations. Black lines show the margin of error. Only matches with one home player are included.</h5>
 
 We chose these groups of matches after looking at the data, and they overlap, so treat this as a strong hint, not a final answer. We also couldn't measure things like travel fatigue or crowd noise.
 
